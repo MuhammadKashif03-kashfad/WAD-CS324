@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Internship application form with client-side validation.">
+  <title>Internship Application | InternshipSeekers</title>
+  <link rel="stylesheet" href="../index.css">
+  <link rel="stylesheet" href="027_Muhammad_Kashif.css">
+</head>
+<body data-root="../" data-page="form-validation">
+  <header class="site-header" id="site-header"></header>
+  <main class="container validation-main">
+    <section class="validation-card card">
+      <span class="eyebrow">Student Application</span>
+      <h1>Apply for an Internship</h1>
+      <p class="subtitle">Share your details and interests so we can learn more about you.</p>
+      <form id="application-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="fullName" type="text" maxlength="60" autocomplete="name" required>
+            <small class="field-error" id="full-name-error">Enter your name using letters and spaces.</small>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" maxlength="254" autocomplete="email" required>
+            <small class="field-error" id="email-error">Enter a valid email address.</small>
+          </div>
+          <div class="field">
+            <label for="phone">Pakistani mobile number</label>
+            <input id="phone" name="phone" type="tel" maxlength="20" placeholder="03XX XXXXXXX or +923XXXXXXXXX" autocomplete="tel" required>
+            <small class="field-error" id="phone-error">Enter a valid Pakistani mobile number.</small>
+          </div>
+          <div class="field">
+            <label for="semester">Current semester</label>
+            <input id="semester" name="semester" type="number" min="1" max="8" step="1" required>
+            <small class="field-error" id="semester-error">Enter a whole semester number from 1 to 8.</small>
+          </div>
+          <div class="field full">
+            <label for="degree">Degree program</label>
+            <input id="degree" name="degree" type="text" maxlength="100" placeholder="For example: BS Computer Science" required>
+            <small class="field-error" id="degree-error">Enter your degree program.</small>
+          </div>
+          <div class="field full">
+            <label for="area">Preferred internship area</label>
+            <select id="area" name="area" required>
+              <option value="">Choose an area</option>
+              <option value="Technology">Technology</option>
+              <option value="Data">Data</option>
+              <option value="Design">Design</option>
+              <option value="Business">Business</option>
+            </select>
+            <small class="field-error" id="area-error">Choose an internship area.</small>
+          </div>
+          <fieldset class="field full choice-group" id="work-mode-group">
+            <legend>Preferred work setup</legend>
+            <label><input type="radio" name="workMode" value="Remote"> Remote</label>
+            <label><input type="radio" name="workMode" value="Hybrid"> Hybrid</label>
+            <label><input type="radio" name="workMode" value="On-site"> On-site</label>
+            <small class="field-error" id="work-mode-error">Select a work setup.</small>
+          </fieldset>
+          <div class="field full">
+            <label for="student-id">Student ID (optional)</label>
+            <input id="student-id" name="studentId" type="text" maxlength="20" placeholder="For example: 057-1234">
+            <small class="field-error" id="student-id-error">Use letters or numbers, with optional hyphens.</small>
+          </div>
+          <div class="field full">
+            <label class="checkbox-label"><input id="confirmation" name="confirmation" type="checkbox" required> I confirm that the information above is correct.</label>
+            <small class="field-error" id="confirmation-error">Please confirm your information.</small>
+          </div>
+        </div>
+        <p class="form-message" id="form-message" aria-live="polite"></p>
+        <button class="button wide" type="submit">Submit application</button>
+      </form>
+    </section>
+  </main>
+  <footer class="container footer" id="site-footer"></footer>
+  <script src="../index.js"></script>
+  <script src="027_Muhammad_Kashif.js"></script>
+</body>
+</html>
